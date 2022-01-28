@@ -6,4 +6,16 @@ https://github.com/syndtr/goleveldb
 
 https://github.com/boltdb/bolt
 
-最终选择：goleveldb
+
+后续：
+
+因考虑到长期监控，固改变策略，准备采用时序数据库
+
+参考：
+
+https://github.com/chenjiandongx/mandodb
+
+https://github.com/freetsdb/freetsdb
+
+https://github.com/lindb/lindb
+
