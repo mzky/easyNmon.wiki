@@ -1,13 +1,13 @@
 ### 目标：go代码，高效率低代价
 
-初筛：
+nosql：
 
 https://github.com/syndtr/goleveldb
 
 https://github.com/boltdb/bolt
 
 
-后续：
+
 
 因考虑到长期监控，固改变策略，准备采用时序数据库
 
@@ -22,5 +22,7 @@ https://github.com/lindb/lindb
 https://github.com/nakabonne/tstorage
 
 
+时序数据库排名
 
+https://db-engines.com/en/ranking/time+series+dbms
 
