@@ -21,6 +21,10 @@ https://github.com/lindb/lindb
 
 https://github.com/nakabonne/tstorage
 
+https://github.com/taosdata/TDengine（x）
+
+https://github.com/influxdata/influxdb
+
 
 时序数据库排名
 
